@@ -1,42 +1,72 @@
-.sub-titulo {color: #573934
-    ; text-decoration: underline;
-     text-decoration-style: dotted;
-     font-size: 24px;
-}
+@import url('https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap');
 
-header { display: flex;
-         justify-content: space-around;
-         align-items: center;
-         flex-wrap: wrap;
-}
-
-.titulo {color: #5C1605;
-text-align: center;
-text-decoration: underline;
-text-decoration-style: wavy;
-font-size: 32px;
-}
-
-.imagenes {width: 50%; height: 50%;}
-
-.fondo {background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR9sdi1SQ-gO5DMSmhEQR443hVagpB6dvMrUD1EIdBXA&s=10);
+body {background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR9sdi1SQ-gO5DMSmhEQR443hVagpB6dvMrUD1EIdBXA&s=10);
 background-repeat: repeat;
-background-position: center
-;background-size: 100px;
+background-position: center;
+background-size: auto;
 }
 
-footer { display: flex;
-        justify-content: space-around;
-        align-items: center;
-        flex-wrap: wrap;
+header {
+  display: flex;
+  justify-content: space-between;             
+  padding: 10px 30px;
+  background-color: #573934;
+}
+
+.titulo {font-family: "Agrave Pro", cursive;;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  text-decoration: underline;
+  text-decoration-style: wavy
 }
 
 
-.lista {font-size: 24px;
-color: #331A15;
+.sub-titulo {font-family: "Agrave Pro", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  text-decoration:underline;
+  text_decoration-style: dotted}
+
+.logo {
+    width: 200px;
+    height: auto;
 }
 
-.titulo :hover{color: #573934;
-background-color: #5C1605;}
+.sociales {display: flex;
+    justify-content: flex-end;
+}
 
-header {justify-content: center;}
+.imagenes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; /* Permite que pasen abajo si no hay espacio */
+  gap: 15px;       /* Espacio limpio entre las imágenes */
+  width: 100%;
+}
+
+.imagenes img {
+  width: 500px;    /* Cambia esto al tamaño real que necesites */
+  max-width: 100%; /* Evita que la imagen rompa el ancho en celulares */
+  height: auto;
+}
+
+.redes {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.regreso {display: flex;
+justify-content: flex-start;
+width: 40px; height: auto;}
+
+.recetas {display:flex;
+justify-content: space-between ;
+justify-items: center;
+font-size: 35px;}
+
+.video{display: flex; width: 40px; height: auto;
+justify-content: center;}
