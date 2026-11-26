@@ -1,55 +1,62 @@
 @import url('https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap');
 
-body {background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR9sdi1SQ-gO5DMSmhEQR443hVagpB6dvMrUD1EIdBXA&s=10);
-background-repeat: repeat;
-background-position: center;
-background-size: auto;
+body {
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR9sdi1SQ-gO5DMSmhEQR443hVagpB6dvMrUD1EIdBXA&s=10);
+  background-repeat: repeat;
+  background-position: center;
+  background-size: auto;
+  margin: 0;
 }
 
 header {
   display: flex;
-  justify-content: space-between;             
+  justify-content: space-between;
+  align-items: center;
   padding: 10px 30px;
   background-color: #573934;
 }
 
-.titulo {font-family: "Agrave Pro", cursive;;
+.titulo {
+  font-family: "Agrave Pro", cursive;
   font-optical-sizing: auto;
-  font-weight: <weight>;
+  font-weight: 700;
   font-style: normal;
   text-decoration: underline;
-  text-decoration-style: wavy
+  text-decoration-style: wavy;
 }
 
-
-.sub-titulo {font-family: "Agrave Pro", cursive;
+.sub-titulo {
+  font-family: "Agrave Pro", cursive;
   font-optical-sizing: auto;
-  font-weight: <weight>;
+  font-weight: 500;
   font-style: normal;
-  text-decoration:underline;
-  text_decoration-style: dotted}
+  text-decoration: underline;
+  text-decoration-style: dotted;
+}
 
 .logo {
-    width: 200px;
-    height: auto;
+  width: 200px;
+  height: auto;
 }
 
-.sociales {display: flex;
-    justify-content: flex-end;
+.sociales {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
 }
 
 .imagenes {
   display: flex;
   justify-content: center;
   align-items: center;
-  flex-wrap: wrap; /* Permite que pasen abajo si no hay espacio */
-  gap: 15px;       /* Espacio limpio entre las imágenes */
+  flex-wrap: wrap;
+  gap: 15px;
   width: 100%;
 }
 
 .imagenes img {
-  width: 500px;    /* Cambia esto al tamaño real que necesites */
-  max-width: 100%; /* Evita que la imagen rompa el ancho en celulares */
+  width: 500px;
+  max-width: 100%;
   height: auto;
 }
 
@@ -59,14 +66,24 @@ header {
   object-fit: contain;
 }
 
-.regreso {display: flex;
-justify-content: flex-start;
-width: 40px; height: auto;}
+.regreso {
+  display: flex;
+  justify-content: flex-start;
+  width: 40px;
+  height: auto;
+}
 
-.recetas {display:flex;
-justify-content: space-between ;
-justify-items: center;
-font-size: 35px;}
+.recetas {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 24px;
+}
 
-.video{display: flex; width: 40px; height: auto;
-justify-content: center;}
+.video {
+  display: flex;
+  width: 400px;
+  max-width: 100%;
+  height: 300px;
+  justify-content: center;
+}
